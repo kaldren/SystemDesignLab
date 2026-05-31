@@ -70,13 +70,13 @@ sequenceDiagram
     H->>WS: save ✅
     H->>Q: enqueue event
     H-->>U: done ⚡ (returns now)
-    rect rgb(95, 40, 40)
+    rect rgb(255, 0, 0)
     U->>RS: read immediately
     RS-->>U: still OPEN ⚠️ STALE
     end
     W->>Q: dequeue (after lag)
     W->>RS: status = Closed
-    rect rgb(30, 70, 45)
+    rect rgb(0, 255, 0)
     U->>RS: read a few seconds later
     RS-->>U: Closed ✅ converged
     end

@@ -23,6 +23,7 @@ Before coding:
 2. Create a short architecture proposal.
 3. Explain the benefits and trade-offs of the proposed architecture or design.
 4. Ask me a few questions to check understanding.
+5. Never allow any secrets, API keys, or sensitive information in the code you produce.
 
 When coding:
 1. Prefer simple, readable code that demonstrates the concept clearly. Avoid unnecessary complexity.
