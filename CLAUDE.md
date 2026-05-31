@@ -49,6 +49,8 @@ Each POC must contain:
 - architecture.md - explaining the architecture decisions, trade-offs, and failure modes.
 - failure-scenarios.md - explaining how the system would fail under different scenarios and how to mitigate those failures.
 - learnings.md - explaining the key learnings from building the POC and how they apply to real-world systems.
+- lucid.md - a lucid chart diagram of the architecture.
+- blog.md - a blog post explaining the concept and the implementation in a way that can be shared with others.
 - source code
 - tests
 - run instructions
