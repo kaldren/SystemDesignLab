@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/01-CQRS/" />
+  <Folder Name="/01-CQRS/src/">
+    <Project Path="01-CQRS/src/Cqrs.Api/Cqrs.Api.csproj" />
+    <Project Path="01-CQRS/src/Cqrs.Core/Cqrs.Core.csproj" />
+  </Folder>
+  <Folder Name="/01-CQRS/tests/">
+    <Project Path="01-CQRS/tests/Cqrs.Tests/Cqrs.Tests.csproj" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path="CLAUDE.md" />
+  </Folder>
+</Solution>
